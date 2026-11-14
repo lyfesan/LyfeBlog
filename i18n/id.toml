@@ -1,0 +1,11 @@
+[home]
+other = "Beranda"
+
+[about]
+other = "Tentang"
+
+[chooseLanguage]
+other = "Pilih bahasa"
+
+[language]
+other = "Bahasa"

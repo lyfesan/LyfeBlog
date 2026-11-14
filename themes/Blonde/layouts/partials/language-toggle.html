@@ -1,0 +1,43 @@
+{{- $page := . -}}
+<details class="relative inline-block text-left" data-language-menu>
+  <summary
+    class="cursor-pointer list-none text-white/80 hover:text-white transition-colors duration-200"
+    aria-label="{{ i18n "chooseLanguage" }}"
+    title="{{ i18n "chooseLanguage" }}"
+  >
+    {{ partial "icon.html" (dict "name" "translate" "class" "text-lg") }}
+  </summary>
+  <nav
+    class="absolute right-0 z-50 mt-2 min-w-44 rounded bg-white py-1 text-sm text-gray-800 shadow-lg dark:bg-warmgray-900 dark:text-white"
+    aria-label="{{ i18n "language" }}"
+  >
+    {{- range hugo.Sites -}}
+      {{- $languageSite := . -}}
+      {{- $translatedPage := false -}}
+      {{- range $page.Rotate "language" -}}
+        {{- if eq .Site.Language.Lang $languageSite.Language.Lang -}}
+          {{- $translatedPage = . -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $href := $languageSite.Home.RelPermalink -}}
+      {{- if $translatedPage -}}
+        {{- $href = $translatedPage.RelPermalink -}}
+      {{- end -}}
+      {{- if eq $languageSite.Language.Lang $page.Site.Language.Lang -}}
+        <span
+          class="block px-4 py-2 font-semibold text-gray-900 dark:text-white"
+          aria-current="page"
+          lang="{{ $languageSite.Language.Lang }}"
+          >{{ $languageSite.Language.Label }}</span
+        >
+      {{- else -}}
+        <a
+          class="block px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-white/80 dark:hover:bg-warmgray-800"
+          href="{{ $href }}"
+          lang="{{ $languageSite.Language.Lang }}"
+          >{{ $languageSite.Language.Label }}</a
+        >
+      {{- end -}}
+    {{- end -}}
+  </nav>
+</details>

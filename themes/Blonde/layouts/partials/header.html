@@ -1,0 +1,102 @@
+<div class="{{ .Site.Params.base_color }} shadow-sm">
+  <div class="container max-w-7xl mr-auto ml-auto">
+    <nav class="flex items-center justify-between flex-wrap px-6 py-4">
+      <div class="flex items-center flex-no-shrink text-white mr-6">
+        <a href="{{ .Site.BaseURL }}"
+          >{{ if .Site.Params.logo }}
+            <img
+              src="{{ .Site.Params.logo }}"
+              alt="{{ .Site.Title }}"
+              class="h-8 w-auto"
+            />
+          {{ else }}
+            <span class="font-semibold text-xl tracking-tight"
+              >{{ .Site.Title }}</span
+            >
+          {{ end }}</a
+        >
+      </div>
+      <div class="flex items-center gap-2 md:hidden">
+        {{ partial "language-toggle.html" . }}
+        <button
+          onclick="toggleDarkMode()"
+          class="rounded p-2 text-white/80 hover:bg-white/10 hover:text-white transition-colors duration-200 cursor-pointer"
+          aria-label="Darkmode Toggle Button"
+        >
+          <span id="icon-moon"
+            >{{ partial "icon.html" (dict "name" "bedtime" "class" "text-lg") }}</span
+          >
+          <span id="icon-sun" class="hidden"
+            >{{ partial "icon.html" (dict "name" "sunny" "class" "text-lg") }}</span
+          >
+        </button>
+        <button
+          id="hamburgerbtn"
+          class="flex items-center rounded p-2 text-white/80 hover:bg-white/10 hover:text-white transition-colors duration-200"
+          aria-label="Hamburger Button"
+        >
+          {{ partial "icon.html" (dict "name" "menu" "class" "text-2xl") }}
+        </button>
+      </div>
+      <div
+        class="hidden w-full md:flex md:items-center md:w-auto"
+        id="mobileMenu"
+      >
+        <div
+          class="mt-4 flex flex-col gap-1 border-t border-white/20 pt-3 md:mt-0 md:flex-row md:items-center md:gap-6 md:border-0 md:pt-0"
+        >
+          {{ range .Site.Menus.main }}
+            <a
+              href="{{ .URL | relLangURL }}"
+              class="no-underline font-medium text-sm text-white/80 hover:text-white py-2 md:py-0 transition-colors duration-200"
+            >
+              {{ i18n .Identifier }}
+            </a>
+          {{ end }}
+        </div>
+        <div
+          class="hidden md:ml-6 md:flex md:items-center md:gap-3 md:border-l md:border-white/30 md:pl-5"
+        >
+          {{ partial "language-toggle.html" . }}
+          <button
+            onclick="toggleDarkMode()"
+            class="rounded p-2 text-white/80 hover:bg-white/10 hover:text-white transition-colors duration-200 cursor-pointer"
+            aria-label="Darkmode Toggle Button"
+          >
+            <span id="icon2-moon"
+              >{{ partial "icon.html" (dict "name" "bedtime" "class" "text-lg") }}</span
+            >
+            <span id="icon2-sun" class="hidden"
+              >{{ partial "icon.html" (dict "name" "sunny" "class" "text-lg") }}</span
+            >
+          </button>
+        </div>
+      </div>
+    </nav>
+  </div>
+</div>
+<style>
+  .active {
+    display: block;
+  }
+</style>
+
+<script>
+  let hamburger = document.getElementById("hamburgerbtn");
+
+  let mobileMenu = document.getElementById("mobileMenu");
+
+  hamburger.addEventListener("click", function () {
+    mobileMenu.classList.toggle("active");
+  });
+
+  document.addEventListener("pointerdown", function (event) {
+    document
+      .querySelectorAll("details[data-language-menu][open]")
+      .forEach(function (menu) {
+        if (!menu.contains(event.target)) {
+          menu.removeAttribute("open");
+        }
+      });
+  });
+</script>

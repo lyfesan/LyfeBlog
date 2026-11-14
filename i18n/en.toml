@@ -1,0 +1,11 @@
+[home]
+other = "Home"
+
+[about]
+other = "About"
+
+[chooseLanguage]
+other = "Choose language"
+
+[language]
+other = "Language"
