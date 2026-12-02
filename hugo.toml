@@ -201,6 +201,10 @@ archive = "archives"
   source = 'assets/notwatching/hugo_stats\.json'
   target = 'css'
 
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
+
 [module]
   [[module.mounts]]
   source = 'assets'
