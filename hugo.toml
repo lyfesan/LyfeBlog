@@ -78,7 +78,7 @@ darkmode = "light"
   thumbnail = true
 
   # Enable the "NO IMAGE" image.
-  noimage = true
+  noimage = false
 
   # See the Tailwind CSS documentation to set it up.
   # Recommended settings are h-32 to h-48.

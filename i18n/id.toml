@@ -9,3 +9,12 @@ other = "Pilih bahasa"
 
 [language]
 other = "Bahasa"
+
+[archives]
+other = "Arsip"
+
+[selectArchive]
+other = "Pilih Arsip..."
+
+[social]
+other = "Sosial"

@@ -77,6 +77,8 @@ one exists; otherwise, it links to that language's home page.
 
 Header menu labels are translated with the keys in `i18n/en.toml` and
 `i18n/id.toml`. When adding a menu item, add its translation key to both files.
+The archive and social widget headings, as well as the archive selector prompt,
+use the same translation files.
 
 ## Customize the site
 

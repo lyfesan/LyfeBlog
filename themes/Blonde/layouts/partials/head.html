@@ -24,13 +24,8 @@
     href="{{ "favicon/favicon-16x16.png" | relURL }}"
   />
   <link rel="manifest" href="{{ "favicon/site.webmanifest" | relURL }}" />
-  <link
-    rel="mask-icon"
-    href=" {{ "favicon/safari-pinned-tab.svg" | relURL }}"
-    color="#5bbad5"
-  />
-  <link rel="shortcut icon" href="{{ "favicon/favicon.ico" | relURL }}" />
-  <meta name="theme-color" content="#ffffff" />
+  <link rel="shortcut icon" href="{{ "favicon.ico" | relURL }}" />
+  <meta name="theme-color" content="#104e64" />
   <meta
     property="og:title"
     content="{{ if not .IsHome }}{{ .Title }}{{ else }}{{ site.Title }}{{ end }}"

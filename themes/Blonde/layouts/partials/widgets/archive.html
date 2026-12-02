@@ -5,7 +5,7 @@
     <p
       class="text-xs font-semibold uppercase tracking-widest text-gray-500 dark:text-gray-400"
     >
-      Archives
+      {{ i18n "archives" }}
     </p>
   </div>
   {{ if eq .Site.Params.archive_dropdown "false" }}
@@ -28,7 +28,7 @@
         name="archive"
         onChange="location.href=value;"
       >
-        <option>Select Archive...</option>
+        <option>{{ i18n "selectArchive" }}</option>
         {{ range $name, $items := .Site.Taxonomies.archives }}
           <option
             value="{{ $.Site.BaseURL }}/archives/{{ $name | urlize | lower }}"
