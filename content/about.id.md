@@ -1,0 +1,14 @@
++++
+date = '2026-12-02T19:00:00+07:00'
+draft = false
+title = 'Tentang'
+author = 'lyfesan'
++++
+
+"Serius? Blog di zaman serba media sosial dan AI?" Itulah yang terpikir pertama kali ketika ide itu muncul kembali di kepala. Sebenarnya ini bukan pertama kali aku mendapat ide seperti ini. Aku kenal blogging jauh sebelum era AI, sekitar tahun 2018 ketika aku masih duduk di bangku SMP dan mencoba membuat blog pribadi sendiri. Blogspot merupakan salah satu platform paling populer pada masa itu. Sayangnya aku masih terlalu muda (dan naif :D) saat itu untuk menulis sesuatu yang layak unttuk dibagikan :D. Yang aku lakukan pada saat itu hanya melakukan copy-paste artikel di internet dan menulis ulang isinya (haha tipikal plagiarisme). Yah dan sekarang di akhir tahun 2026 ini aku mencoba lagi untuk menulis blog pribadi yang "*proper*" dengan ilmu yang aku dapatkan ketika kuliah teknik informatika. Ya pada dasarnya ini adalah caraku untuk mengisi waktu luang setelah lulus sambil melakukan *job hunting* (*mann* serius, cari kerja di bidang *software engineering* tanpa pengalaman/portofolio yang bagus di 2026 itu sangatlah menantang). Oleh karena itu, blog ini juga merupakan tempat untuk melatih *skill web development* dan menemukan hal-hal baru melalui *learning by doing*.
+
+Tujuanku membuat blog ini adalah untuk berbagi tentang apa yang aku alami dalam kehidupan. Kebanyakan mungkin tentang hobi seperti jalan-jalan, *review* buku, atau sekadar menulis opini tentang suatu hal. Aku juga berencana membagikan hal-hal yang terkait dengan *tech* seperti *software* atau AI/ML *development*. Anggap saja seperti catatan pribadi dari pengalamanku, yah mungkin sekarang orang lebih suka membagikan di media sosial seperti Instagram atau X. Tapi aku bukan orang yang terlalu suka membuat konten apalagi video. Aku lebih suka menulis dengan leluasa dan mengutarakan pikiran tanpa batas. Mungkin blog bukan hal terbaik untuk dilakukan di era AI, tetapi aku tetap melakukannya karena aku bisa membaca kembali apa yang telah aku tulis di masa lalu. Blog ini juga membantu aku agar tidak terlalu bergantung pada AI, serius *man*, dalam 2 atau 3 tahun belakangan ini aku sangat bergantung pada AI untuk melakukan hampir semua hal. Aku ingin mencoba membagikan pemikiranku dengan menulis artikel organik bebas dari AI.
+
+Terakhir, blog ini tersedia dalam dua bahasa, Inggris dan Indonesia, Aku menulisnya dalam dua bahasa agar teman-temanku serta audiens luar juga bisa membaca apa yang aku bagikan di sini. Semoga artikel yang aku bagikan bermanfaat dan bisa memberikan *insight* tentang apapun dalam hidup ini. Terima kasih :D.
+
+*Best regards*, **lyfesan**
