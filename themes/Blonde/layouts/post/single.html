@@ -27,7 +27,7 @@
         </div>
       </aside>
       {{ if .Params.image }}
-      <img class="py-4" src="{{ .Params.image | absURL }}">
+      <img class="post-featured-image py-4" src="{{ .Params.image | absURL }}">
       {{ end }}
       {{ if and (and (.Site.Params.ad.googleAdSense) (.Site.Params.ad.postTop)) (.Site.Params.ad.adslot) }}
       <ins class="adsbygoogle" style="display:block" data-ad-client="{{.Site.Params.ad.googleAdSense}}"

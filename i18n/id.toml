@@ -18,3 +18,36 @@ other = "Pilih Arsip..."
 
 [social]
 other = "Sosial"
+
+[shareThisPost]
+other = "Bagikan postingan ini"
+
+[shareOnX]
+other = "Bagikan di X (Twitter)"
+
+[shareOnFacebook]
+other = "Bagikan di Facebook"
+
+[shareOnLINE]
+other = "Bagikan di LINE"
+
+[shareOnLinkedIn]
+other = "Bagikan di LinkedIn"
+
+[shareOnWhatsApp]
+other = "Bagikan di WhatsApp"
+
+[shareByEmail]
+other = "Bagikan melalui email"
+
+[email]
+other = "Email"
+
+[copyLink]
+other = "Salin tautan"
+
+[copy]
+other = "Salin"
+
+[linkCopied]
+other = "Tautan disalin!"

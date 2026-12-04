@@ -18,3 +18,36 @@ other = "Select Archive..."
 
 [social]
 other = "Social"
+
+[shareThisPost]
+other = "Share this post"
+
+[shareOnX]
+other = "Share on X (Twitter)"
+
+[shareOnFacebook]
+other = "Share on Facebook"
+
+[shareOnLINE]
+other = "Share on LINE"
+
+[shareOnLinkedIn]
+other = "Share on LinkedIn"
+
+[shareOnWhatsApp]
+other = "Share on WhatsApp"
+
+[shareByEmail]
+other = "Share by email"
+
+[email]
+other = "Email"
+
+[copyLink]
+other = "Copy link"
+
+[copy]
+other = "Copy"
+
+[linkCopied]
+other = "Link copied!"

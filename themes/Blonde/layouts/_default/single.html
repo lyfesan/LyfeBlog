@@ -11,6 +11,9 @@
       <h1 class="title text-4xl font-bold mb-2">{{.Title}}</h1>
       <div class="content prose md:prose-base lg:prose-lg max-w-none dark:prose-invert py-1">{{.Content}}</div>
     </article>
+    {{ if eq .Section "posts" }}
+      {{ partial "share.html" . }}
+    {{ end }}
   </main>
   {{ if .Site.Params.widgets.display }}
     {{ partial "widgets.html" . }}

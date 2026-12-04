@@ -7,7 +7,7 @@
     <p
       class="text-xs font-semibold uppercase tracking-widest text-gray-400 dark:text-gray-500 mb-3"
     >
-      Share this post
+      {{ i18n "shareThisPost" }}
     </p>
     <div class="flex flex-wrap gap-2">
       {{- range $services -}}
@@ -16,7 +16,7 @@
             href="https://twitter.com/intent/tweet?text={{ $title | urlquery }}&url={{ $permalink | urlquery }}"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Share on X (Twitter)"
+            aria-label="{{ i18n "shareOnX" }}"
             class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-gray-900 text-white text-sm font-medium hover:bg-gray-700 transition-colors duration-200"
           >
             {{ partial "icon.html" (dict "name" "twitter-x" "class" "text-base") }}<span
@@ -29,7 +29,7 @@
             href="https://www.facebook.com/sharer/sharer.php?u={{ $permalink | urlquery }}"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Share on Facebook"
+            aria-label="{{ i18n "shareOnFacebook" }}"
             class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-blue-600 text-white text-sm font-medium hover:bg-blue-700 transition-colors duration-200"
           >
             {{ partial "icon.html" (dict "name" "facebook" "class" "text-base") }}<span
@@ -42,7 +42,7 @@
             href="https://social-plugins.line.me/lineit/share?url={{ $permalink | urlquery }}"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Share on LINE"
+            aria-label="{{ i18n "shareOnLINE" }}"
             class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-green-500 text-white text-sm font-medium hover:bg-green-600 transition-colors duration-200"
           >
             {{ partial "icon.html" (dict "name" "line" "class" "text-base") }}<span
@@ -55,7 +55,7 @@
             href="https://www.linkedin.com/sharing/share-offsite/?url={{ $permalink | urlquery }}"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Share on LinkedIn"
+            aria-label="{{ i18n "shareOnLinkedIn" }}"
             class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-blue-700 text-white text-sm font-medium hover:bg-blue-800 transition-colors duration-200"
           >
             {{ partial "icon.html" (dict "name" "linkedin" "class" "text-base") }}<span
@@ -68,7 +68,7 @@
             href="https://wa.me/?text={{ $title | urlquery }}%20{{ $permalink | urlquery }}"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Share on WhatsApp"
+            aria-label="{{ i18n "shareOnWhatsApp" }}"
             class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-green-600 text-white text-sm font-medium hover:bg-green-700 transition-colors duration-200"
           >
             {{ partial "icon.html" (dict "name" "whatsapp" "class" "text-base") }}<span
@@ -79,11 +79,11 @@
         {{- if eq . "mail" -}}
           <a
             href="mailto:?subject={{ $title | urlquery }}&body={{ $permalink | urlquery }}"
-            aria-label="Share by email"
+            aria-label="{{ i18n "shareByEmail" }}"
             class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-gray-500 text-white text-sm font-medium hover:bg-gray-600 transition-colors duration-200"
           >
             {{ partial "icon.html" (dict "name" "mail" "class" "text-base") }}<span
-              >Email</span
+              >{{ i18n "email" }}</span
             >
           </a>
         {{- end -}}
@@ -91,12 +91,12 @@
           <button
             id="share-copy-btn"
             onclick="copyShareLink(this)"
-            title="Copy link"
-            aria-label="Copy link"
+            title="{{ i18n "copyLink" }}"
+            aria-label="{{ i18n "copyLink" }}"
             class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-gray-100 text-gray-700 text-sm font-medium hover:bg-gray-200 transition-colors duration-200 cursor-pointer border-0 dark:bg-warmgray-700 dark:text-gray-300 dark:hover:bg-warmgray-600"
           >
             {{ partial "icon.html" (dict "name" "link" "class" "text-base") }}<span
-              >Copy</span
+              >{{ i18n "copy" }}</span
             >
           </button>
         {{- end -}}
@@ -106,17 +106,19 @@
 <script>
   (function () {
     const shareUrl = {{ $permalink | jsonify }};
+    const copyLabel = {{ i18n "copy" | jsonify }};
+    const copyLinkLabel = {{ i18n "copyLink" | jsonify }};
+    const linkCopiedLabel = {{ i18n "linkCopied" | jsonify }};
     window.copyShareLink = function (btn) {
       navigator.clipboard.writeText(shareUrl).then(function () {
-        const orig = btn.title;
         const origContent = btn.innerHTML;
-        btn.title = "Copied!";
-        btn.innerHTML = origContent.replace("Copy", "Copied!");
-        btn.setAttribute("aria-label", "Copied!");
+        btn.title = linkCopiedLabel;
+        btn.innerHTML = origContent.replace(copyLabel, linkCopiedLabel);
+        btn.setAttribute("aria-label", linkCopiedLabel);
         setTimeout(function () {
-          btn.title = orig;
+          btn.title = copyLinkLabel;
           btn.innerHTML = origContent;
-          btn.setAttribute("aria-label", "Copy link");
+          btn.setAttribute("aria-label", copyLinkLabel);
         }, 2000);
       }).catch(function () {
         const el = document.createElement("textarea");
