@@ -1,6 +1,10 @@
 +++
-date = '{{ .Date }}'
-archives = ['{{ dateFormat "2026/01" .Date }}']
-draft = true
+author = 'lyfesan'
 title = '{{ replace .File.ContentBaseName "-" " " | title }}'
+draft = true
+date = {{ dateFormat "2006-01-02" .Date }}
+description = ''
+tags = ['','']
+categories = ['','']
+archives = ["{{ dateFormat "2006/01" .Date }}"]
 +++

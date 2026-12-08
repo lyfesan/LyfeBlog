@@ -21,3 +21,28 @@
   --pagefind-ui-border-radius: 4px;
   --pagefind-ui-image-border-radius: 4px;
 }
+
+.post-featured-image {
+  display: block;
+  max-width: 100%;
+  max-height: 70vh;
+  height: auto;
+  object-fit: contain;
+  margin-inline: auto;
+}
+
+.prose img {
+  max-width: 100%;
+  max-height: 70vh;
+  height: auto;
+  object-fit: contain;
+}
+
+figure.center {
+  text-align: center;
+  margin: 0 auto;
+}
+
+figure.center img {
+  margin: 0 auto;
+}

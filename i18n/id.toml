@@ -1,8 +1,23 @@
 [home]
 other = "Beranda"
 
+[pageNotFound]
+other = "Halaman Tidak Ditemukan"
+
+[returnHome]
+other = "Kembali ke Beranda"
+
 [about]
 other = "Tentang"
+
+[categories]
+other = "Kategori"
+
+[tags]
+other = "Tagar"
+
+[recentPosts]
+other = "Postingan terbaru"
 
 [chooseLanguage]
 other = "Pilih bahasa"

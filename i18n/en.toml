@@ -1,8 +1,23 @@
 [home]
 other = "Home"
 
+[pageNotFound]
+other = "Page Not Found"
+
+[returnHome]
+other = "Return to Home"
+
 [about]
 other = "About"
+
+[categories]
+other = "Categories"
+
+[tags]
+other = "Tags"
+
+[recentPosts]
+other = "Recent posts"
 
 [chooseLanguage]
 other = "Choose language"

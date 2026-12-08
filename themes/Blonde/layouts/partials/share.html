@@ -105,10 +105,10 @@
   </div>
 <script>
   (function () {
-    const shareUrl = {{ $permalink | jsonify }};
-    const copyLabel = {{ i18n "copy" | jsonify }};
-    const copyLinkLabel = {{ i18n "copyLink" | jsonify }};
-    const linkCopiedLabel = {{ i18n "linkCopied" | jsonify }};
+    const shareUrl = {{ $permalink | jsonify | safeJS }};
+    const copyLabel = {{ i18n "copy" | jsonify | safeJS }};
+    const copyLinkLabel = {{ i18n "copyLink" | jsonify | safeJS }};
+    const linkCopiedLabel = {{ i18n "linkCopied" | jsonify | safeJS }};
     window.copyShareLink = function (btn) {
       navigator.clipboard.writeText(shareUrl).then(function () {
         const origContent = btn.innerHTML;
